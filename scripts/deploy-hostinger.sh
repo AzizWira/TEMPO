@@ -23,7 +23,9 @@ ln -s "$app_root/shared/storage" "$release/storage"
 ln -s "$app_root/shared/.env" "$release/.env"
 chmod 600 "$app_root/shared/.env"
 cd "$release"
-composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction --no-progress
+composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction --no-progress --no-scripts
+# Shared hosting disables proc_open; invoke discovery directly instead of a Composer subprocess.
+php artisan package:discover --no-ansi
 if ! grep -q '^APP_KEY=base64:' "$app_root/shared/.env"; then
     php artisan key:generate --force --no-ansi
 fi

@@ -19,6 +19,8 @@ Gunakan PHP 8.2 atau lebih baru, MySQL/MariaDB, dan Composer. Set `APP_ENV=produ
 
 SSH key dan password database tidak disimpan di repository. Gunakan kredensial SSH yang sudah dikonfigurasi di komputer pengelola. Tidak diperlukan npm/Vite; semua aset tampilan sudah berada di `public`.
 
+Karena shared hosting membatasi `proc_open`, pemasangan Composer memakai `--no-scripts`, lalu `php artisan package:discover` dijalankan langsung. Script deployment tidak mengubah pembatasan fungsi PHP pada hosting.
+
 ## Rilis
 
 1. Jalankan pengujian lokal: `php artisan test` dan `composer validate`.
