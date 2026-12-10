@@ -1,0 +1,8 @@
+@extends('layouts.app')
+@section('title','Kelola waktu, capai tujuan')
+@section('content')
+<header class="public-header"><x-brand /><a href="/login" class="button secondary">Masuk ke TEMPO</a></header>
+<main id="main" class="welcome-page"><div class="welcome-copy"><span class="pill"><x-icon name="sparkles" />Langkah kecil, kebiasaan baik</span><h1>Kelola waktu.<br>Kenali dirimu.<br><em>Capai tujuan.</em></h1><p>Bangun kebiasaan datang tepat waktu dengan rencana yang lebih terarah, pengingat, dan ruang untuk refleksi.</p><a href="/login" class="button">Mulai perjalananmu</a><div class="welcome-benefits"><span><x-icon name="check" />Belajar regulasi diri</span><span><x-icon name="check" />Pantau progresmu</span></div></div><div class="welcome-art"><img src="/images/welcome.webp" alt="Karyawan merencanakan hari dengan notebook dan jam" fetchpriority="high"><span class="floating-note"><span class="mint-circle"><x-icon name="check" /></span><span>Selangkah lebih siap<strong>Untuk hari yang lebih baik.</strong></span></span></div></main>
+<section class="welcome-steps" aria-label="Tahap regulasi diri"><article><span class="icon-tile"><x-icon name="target" /></span><div><h3>Rencanakan</h3><p>Tetapkan target yang realistis.</p></div></article><article><span class="icon-tile mint"><x-icon name="check" /></span><div><h3>Lakukan</h3><p>Bangun kebiasaan, satu per satu.</p></div></article><article><span class="icon-tile yellow"><x-icon name="edit" /></span><div><h3>Refleksikan</h3><p>Pelajari progres dan terus tumbuh.</p></div></article></section>
+<footer class="public-footer">TEMPO · Tepat, Evaluatif, Mandiri, Produktif, Optimal.<span>Demo tugas magang · Data contoh</span></footer>
+@endsection

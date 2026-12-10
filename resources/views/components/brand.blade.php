@@ -1,0 +1,1 @@
+<a href="{{ auth()->check() ? (auth()->user()->role === 'supervisor' ? '/supervisor' : '/beranda') : '/' }}" class="brand" aria-label="TEMPO beranda"><span class="brand-mark"><x-icon name="stopwatch" /></span><span>TEMPO<small>Tumbuh tepat waktu.</small></span></a>
