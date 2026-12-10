@@ -15,6 +15,8 @@ test -f "$archive"
 test -s "$app_root/shared/.env"
 test ! -e "$release"
 test -d "$public_root"
+# LiteSpeed must be able to traverse these non-secret parent directories.
+chmod 755 "$HOME/apps" "$app_root"
 mkdir -p "$release" "$app_root/backups" "$app_root/shared/storage/framework/cache/data" "$app_root/shared/storage/framework/sessions" "$app_root/shared/storage/framework/views" "$app_root/shared/storage/logs" "$app_root/shared/storage/app/private" "$app_root/shared/storage/app/public"
 tar -xzf "$archive" -C "$release"
 cp -a "$release/storage/." "$app_root/shared/storage/"

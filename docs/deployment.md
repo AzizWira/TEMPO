@@ -21,6 +21,8 @@ SSH key dan password database tidak disimpan di repository. Gunakan kredensial S
 
 Karena shared hosting membatasi `proc_open`, pemasangan Composer memakai `--no-scripts`, lalu `php artisan package:discover` dijalankan langsung. Script deployment tidak mengubah pembatasan fungsi PHP pada hosting.
 
+`.htaccess` memakai `RewriteBase /` agar URL Laravel tetap bekerja ketika document root berupa symlink. Direktori induk release memiliki izin traversal 755; shared `.env` tetap berizin 600 dan berada di direktori privat.
+
 ## Rilis
 
 1. Jalankan pengujian lokal: `php artisan test` dan `composer validate`.
